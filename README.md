@@ -3,6 +3,8 @@
 This repository contains the code and pretrained model files used for the manuscript
 **Can genes be described in natural language like images?**
 
+The frozen open-portrait workflow is documented in [workflows/open_portrait](workflows/open_portrait/README.md). It includes numerical encoder training, the anonymous evidence-selection rule and the open-text request builder. The earlier RNA–text alignment workflow and its original manuscript assets are described below.
+
 The repository is organized for code availability. Processed data, validation
 profiles, full runtime artifacts and figure source data are deposited in a
 private Zenodo record with reserved DOI
