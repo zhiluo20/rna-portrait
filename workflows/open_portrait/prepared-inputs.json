@@ -1,0 +1,74 @@
+{
+  "INPUT_DRAWS_seed11.npz": {
+    "sha256": "5e9428254bab39a29fa7f9c9ba34a499bb4707b8b15e2bd2180e4484f8b93876",
+    "size": 13472212
+  },
+  "INPUT_DRAWS_seed29.npz": {
+    "sha256": "c7138b115b48073ad84b45abe2a29db411b0a2eba6eebbff2dd5f3eaae70d9eb",
+    "size": 13474565
+  },
+  "INPUT_DRAWS_seed47.npz": {
+    "sha256": "ecf26ba59d84b1278faaf8bcaef3129318e8525ee2af50dd0bdc0774fc7bba5e",
+    "size": 13474414
+  },
+  "SOURCE_SUPERVISION.npz": {
+    "sha256": "850a92efda3610fb5c4b7bb9d408a3ddbeda4387bf497f8860b78b760de84335",
+    "size": 682298
+  },
+  "language_vectors.npz": {
+    "sha256": "0596103f4abbabe6a3329da04f788505b944598e46ca1e7247a631db9de8eadf",
+    "size": 100196
+  },
+  "metadata.json": {
+    "sha256": "155d07865148881c222ae0e59031bc4cbf56343f286517299a45a4cd06b0fd5e",
+    "size": 3664546
+  },
+  "model_inputs.npz": {
+    "sha256": "5bf9ab9f11332d5bec8014b44dafaf195fc1fd3d1060401d214f0addf16a90c9",
+    "size": 239729791
+  },
+  "provenance/dataset_certificate.json": {
+    "sha256": "40c9897b4594ab9b2cf4ad0676da1cafbceb059aa7ff54e39fff9c404bd478e7",
+    "size": 201086
+  },
+  "ranks_full.npy": {
+    "sha256": "85e010bb2680e14caaaf0f5008b702b97d66fb2f92bedd6aa3a16098c030bc35",
+    "size": 1336297936
+  },
+  "seed11/INITIAL_STATE.pt": {
+    "sha256": "7cb4c35be9db60619685ea48dc0390b297b154bf1e12ae295e200c726d535b25",
+    "size": 3796564
+  },
+  "seed11/MATCHED_PLAN.npz": {
+    "sha256": "53c0ae8bd0f2b5570d2ded4c82807d6c0fd0ab65e978224df771dfbb0c29e59d",
+    "size": 88075
+  },
+  "seed11/queries.npz": {
+    "sha256": "802b35c81cb50d8994047af27a009ce8b7a3ef508828b8948eb91d5479b92ca4",
+    "size": 129640
+  },
+  "seed29/INITIAL_STATE.pt": {
+    "sha256": "c59ca8322a9856d3966f3c3b6f7e5f360fb85a8b7700fc4e726485b3187f210a",
+    "size": 3796564
+  },
+  "seed29/MATCHED_PLAN.npz": {
+    "sha256": "ba5aae45506713c551ef2f641c1f8e8adf4214a45450747528c0320beb2e7f09",
+    "size": 87965
+  },
+  "seed29/queries.npz": {
+    "sha256": "21b4345671fb5b448f8a6d1aae1d1d81fd6e7b2169cd37b91bcd4ab24d504e8b",
+    "size": 129640
+  },
+  "seed47/INITIAL_STATE.pt": {
+    "sha256": "b8dc6bf4057d7ad1ce8662777bfa1820454ecc2fa38aba1e964bba87dd5b7a2e",
+    "size": 3796564
+  },
+  "seed47/MATCHED_PLAN.npz": {
+    "sha256": "999aea53eac581b5e1b27ee59083c0a3989f613ed3162c6c43360ac4afec2bc5",
+    "size": 88008
+  },
+  "seed47/queries.npz": {
+    "sha256": "e5861fe7381cc2b13502ae0127265ef9acf61bea35bd3abbb2f57913573eaff6",
+    "size": 129640
+  }
+}
